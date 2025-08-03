@@ -113,13 +113,19 @@ app.DoJavaScriptFile("${jsScriptPath}")
 `.trim();
 }
 
-console.log("Creating JS script");
+console.log("Creating JS script...");
 fs.writeFileSync(jsScriptPath, createJsScript());
+console.log("Created JS script");
 
-console.log("Create VBS script");
+console.log("Creating VBS script...");
 fs.writeFileSync(vbsScriptPath, createVbsScript());
+console.log("Created VBS script");
 
-console.log("Running VBS script");
+console.log("Running VBS script...");
 childProcess.execSync(`cscript //nologo ${vbsScriptPath}`);
+console.log("Finished running");
 
-// profit
+childProcess.execSync(`node ${path.join(__dirname, "./scripts/build-directory.js")}`);
+childProcess.execSync(
+  `node ${path.join(__dirname, "./scripts/clean-logos-directory.js")}`
+);

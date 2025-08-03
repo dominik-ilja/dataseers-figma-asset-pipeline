@@ -1,6 +1,6 @@
 var logoFolderPath = "C:\\Users\\DominikJulak\\Desktop\\Main\\DataSeers\\GitHub\\figma-assets-pipeline\\logos";
 var outputFolderPath = "C:\\Users\\DominikJulak\\Desktop\\Main\\DataSeers\\GitHub\\figma-assets-pipeline\\logos"
-var logPath = "C:\\Users\\DominikJulak\\Desktop\\Main\\DataSeers\\GitHub\\figma-assets-pipeline\\logs\\log.1753125926307.txt";
+var logPath = "C:\\Users\\DominikJulak\\Desktop\\Main\\DataSeers\\GitHub\\figma-assets-pipeline\\logs\\log.1753130701289.txt";
 var logFile = new File(logPath);
 
 logFile.open("a");
